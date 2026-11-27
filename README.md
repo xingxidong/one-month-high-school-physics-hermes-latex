@@ -1,24 +1,18 @@
 # 一个月打通高中物理
 
-本项目用于编写《一个月打通高中物理》讲义。
+这里保存《一个月打通高中物理》的讲义源稿。正文、公式和章节用 LaTeX 排版，示意图用 TikZ 绘制。
 
-技术路线：
-
-- Hermes：负责生成和修改 LaTeX/TikZ 源文件
-- LaTeX：负责正文、公式、章节结构和出版级排版
-- TikZ：负责高中物理示意图
-- Codex：负责审核 Git diff、物理内容、LaTeX 编译和 TikZ 图像
-- Git：负责版本管理
+Hermes 编写和修改源稿，Codex 检查版本差异、物理内容、编译结果和配图。每次修改用 Git 记录。
 
 ## 基本命令
 
-进入项目：
+在本机进入项目目录。
 
 ```bash
 cd ~/dongxingxi/一个月打通高中物理-Hermes-LaTeX
 ```
 
-初始化 Git：
+首次建库时，初始化 Git。
 
 ```bash
 git init
@@ -29,7 +23,7 @@ git add .
 git commit -m "初始化《一个月打通高中物理》LaTeX/TikZ 项目"
 ```
 
-编译：
+编译讲义。
 
 ```bash
 xelatex -interaction=nonstopmode -halt-on-error main.tex
